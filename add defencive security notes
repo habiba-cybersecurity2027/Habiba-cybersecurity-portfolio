@@ -1,0 +1,59 @@
+🔐 Cybersecurity Learning Journey
+
+This repository documents my daily progress in cybersecurity, including TryHackMe rooms and practical Linux exercises.
+
+📅 Day 1 – Introduction to Defensive Security
+
+Platform: TryHackMe
+
+Room: Introduction to Defensive Security
+
+What I Learned
+Basic introduction to defensive security.
+Understanding the importance of protecting systems.
+Introduction to the defensive side of cybersecurity.
+
+Status: ✅ Room Completed
+
+📅 Day 2 – Search Skills & Hashcat Practice
+1. Search Skills
+
+Platform: TryHackMe
+
+Room: Search Skills
+
+What I Learned
+Basic search techniques.
+Using search engines effectively.
+Finding relevant information online.
+Introduction to search operators.
+
+Status: ✅ Room Completed
+
+2. Hashcat Practice
+
+Operating System: Kali Linux
+
+Tool: Hashcat
+
+What I Practiced
+Introduction to Hashcat.
+Exploring the tool in Kali Linux.
+Learning about password hashing.
+Understanding basic password security concepts.
+
+Status: 🔄 Practice in Progress
+
+🎯 Next Learning Goals
+Continue learning Linux commands.
+Explore more cybersecurity tools.
+Complete additional TryHackMe rooms.
+Improve practical cybersecurity knowledge.
+📚 Learning Resources
+TryHackMe
+Kali Linux
+Hashcat
+
+Learning Philosophy: Learn something new every day, practice consistently, and document every step of the journey.
+
+#Cybersecurity #TryHackMe #KaliLinux #Hashcat #LearningJourney
